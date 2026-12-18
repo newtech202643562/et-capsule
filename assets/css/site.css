@@ -736,3 +736,10 @@ img,svg{max-width:100%}
   .wrap{padding:0 14px}
   .brand-sub{display:none}
 }
+
+/* شريط التبويبات: يلتف بدل التمرير الأفقي على الشاشات الصغيرة */
+@media (max-width:700px){
+  .tabs-inner{flex-wrap:wrap;overflow-x:visible;justify-content:center;padding:8px 12px;gap:6px}
+  .tab{flex:0 1 auto}
+  body.tab-mode .tabs-inner{padding:8px 12px}
+}
